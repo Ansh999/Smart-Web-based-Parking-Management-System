@@ -1,0 +1,16 @@
+{
+  "name": "smart-parking-management-system",
+  "version": "1.0.0",
+  "description": "Smart Parking Management System (SERN Stack - SQL, Express, React, Node)",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
+    "server": "node server/server.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "node test_server.js"
+  },
+  "keywords": ["parking", "sern", "react", "express", "postgres"],
+  "author": "Smart Parking Team",
+  "license": "MIT"
+}
